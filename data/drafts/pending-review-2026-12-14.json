@@ -1,0 +1,96 @@
+[
+  {
+    "id": "a1-00",
+    "icon": "🔤",
+    "title": "Pronunciation & alphabet",
+    "blurb": "Czech-specific letters and diacritics, and why Czech spelling is one of the most phonetic in Europe.",
+    "vocab": [
+      {
+        "word": "Řeka",
+        "translation": "river",
+        "example": "Řeka teče kolem města."
+      },
+      {
+        "word": "Měsíc",
+        "translation": "month / moon",
+        "example": "Měsíc má třicet dní."
+      },
+      {
+        "word": "Dům",
+        "translation": "house",
+        "example": "Můj dům je v centru."
+      },
+      {
+        "word": "Úkol",
+        "translation": "task / homework",
+        "example": "Mám domácí úkol."
+      },
+      {
+        "word": "Starý",
+        "translation": "old",
+        "example": "To je starý most."
+      },
+      {
+        "word": "Chléb",
+        "translation": "bread",
+        "example": "Kupuju chléb a mléko."
+      },
+      {
+        "word": "Děti",
+        "translation": "children",
+        "example": "Děti si hrají venku."
+      },
+      {
+        "word": "Čárka a háček",
+        "translation": "acute accent and caron (the two main diacritics)",
+        "example": "Čárka prodlužuje samohlásku, háček mění zvuk souhlásky."
+      }
+    ],
+    "grammarNote": {
+      "title": "Czech spelling is almost perfectly phonetic",
+      "text": "Once you know a handful of symbols, you can read any Czech word aloud correctly — there are no silent letters and very few surprises. The čárka (´) lengthens a vowel without changing its sound: a→á, e→é, i→í, o→ó, u→ú, y→ý (starý has a long ý at the end, just a longer version of y). The háček (ˇ) changes a consonant's sound instead: c→č, s→š, z→ž, r→ř, and on e it signals that the preceding d/t/n is soft (d, t, n → ď, ť, ň), which is why ě in měsíc and děti softens the consonant before it rather than being a separate vowel sound. Ř is a sound with no English equivalent — roughly a trilled r fused with the ž in \"measure\" — found in words like řeka and Dvořák. Ů and ú represent the exact same long u sound: ú appears at the start of a word or after a prefix (úkol), ů everywhere else (dům). Finally, ch is treated as a single letter in the Czech alphabet (sorted right after h) and is pronounced like the ch in the Scottish \"loch\", not like English \"ch\" in \"chair\"."
+    },
+    "check": [
+      {
+        "task": "mc",
+        "prompt": "Which diacritic lengthens a vowel without changing how it sounds, as in a → á?",
+        "options": [
+          "Háček",
+          "Čárka",
+          "Apostrof",
+          "Kroužek"
+        ],
+        "answer": 1,
+        "explanation": "Čárka (´) marks a long vowel — the vowel quality stays the same, it's just held longer.",
+        "note": "Háček (ˇ), by contrast, changes which consonant sound you make, e.g. s → š."
+      },
+      {
+        "task": "true_false",
+        "prompt": "Ř is pronounced the same as a plain R.",
+        "options": [
+          "Ano",
+          "Ne"
+        ],
+        "answer": 1,
+        "explanation": "Ř is a distinct sound with no English equivalent, roughly a trilled r blended with the ž sound — it is not just a rolled r.",
+        "note": "Words like řeka and Dvořák are the classic examples used to test this sound."
+      },
+      {
+        "task": "gap_fill",
+        "prompt": "The long u sound in the middle or at the end of a word (as in d_m, \"house\") is spelled with ___.",
+        "accepted": [
+          "ů"
+        ],
+        "explanation": "Ů is used mid-word or at the end (dům); ú is used at the start of a word or right after a prefix (úkol) — both represent the same long u sound."
+      },
+      {
+        "task": "transformation",
+        "prompt": "A čárka lengthens a vowel without changing its sound: a becomes á. Following the same rule, what does e become when a čárka is added? ___",
+        "accepted": [
+          "é"
+        ],
+        "explanation": "e + čárka = é — still the same vowel sound, just held longer, as in \"mléko\"."
+      }
+    ]
+  }
+]
